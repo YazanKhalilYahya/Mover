@@ -1,3 +1,5 @@
+HEAD
+
 # MOVER
 
 Customer-facing booking app for MOVER moving services.
@@ -59,4 +61,4 @@ Create a local `.env.local` file and add the required environment variables for 
 
 ## License
 
-No license specified.
+# No license specified.
