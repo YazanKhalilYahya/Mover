@@ -2,11 +2,16 @@ import { NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { bookingSchema } from "@/lib/validations/booking";
 
-const turnstileSecretKey = process.env.TURNSTILE_SECRET_KEY;
 const appUrl = process.env.NEXT_PUBLIC_APP_URL;
 
-if (!turnstileSecretKey) {
-  throw new Error("Missing TURNSTILE_SECRET_KEY environment variable.");
+function getTurnstileSecretKey() {
+  const key = process.env.TURNSTILE_SECRET_KEY;
+
+  if (!key) {
+    throw new Error("Missing TURNSTILE_SECRET_KEY environment variable.");
+  }
+
+  return key;
 }
 
 type TurnstileResponse = {
@@ -18,7 +23,7 @@ type TurnstileResponse = {
 
 async function verifyTurnstile(token: string, ip?: string | null) {
   const formData = new FormData();
-  formData.append("secret", turnstileSecretKey);
+  formData.append("secret", getTurnstileSecretKey());
   formData.append("response", token);
 
   if (ip) {
