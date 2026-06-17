@@ -18,7 +18,7 @@ export default function Hero() {
         preload="auto"
         poster="/images/secon-carton-track-image.png"
         src="/videos/hero-moving.mp4"
-        aria-label="Velora Umzüge hero background video"
+        aria-hidden="true"
       />
 
       <div className="hero-video-dim" />
@@ -53,7 +53,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
         >
-          <p className="eyebrow">Velora Umzüge</p>
+          <p className="eyebrow">Mover</p>
 
           <h1 id="hero-heading">
             Professionelle Umzüge mit klarer Planung und einem Auftritt, der

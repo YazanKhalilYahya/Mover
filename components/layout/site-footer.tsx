@@ -47,7 +47,7 @@ export default function SiteFooter() {
               <a href="tel:+496912345678">+49 69 123 45 678</a>
             </li>
             <li>
-              <a href="mailto:info@velora-umzuege.de">info@mover.de</a>
+              <a href="mailto:info@mover.de">info@mover.de</a>
             </li>
             <li>Frankfurt am Main, Hessen</li>
             <li>Mo–Sa · 08:00–18:00</li>
