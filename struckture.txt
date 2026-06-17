@@ -1,0 +1,35 @@
+mover/
+├─ app/
+│  ├─ api/
+│  │  └─ bookings/
+│  │     └─ route.ts
+│  ├─ booking/
+│  │  └─ page.tsx
+│  ├─ layout.tsx
+│  ├─ page.tsx
+│  └─ globals.css
+├─ components/
+│  ├─ booking/
+│  │  ├─ booking-form.tsx
+│  │  ├─ booking-steps.tsx
+│  │  └─ booking-summary.tsx
+│  ├─ layout/
+│  │  ├─ header.tsx
+│  │  └─ footer.tsx
+│  └─ sections/
+│     ├─ hero.tsx
+│     ├─ services.tsx
+│     ├─ process.tsx
+│     ├─ coverage.tsx
+│     └─ testimonials.tsx
+├─ lib/
+│  ├─ supabase/
+│  │  ├─ client.ts
+│  │  └─ server.ts
+│  └─ validations/
+│     └─ booking.ts
+├─ public/
+├─ .env.local
+├─ package.json
+├─ tailwind.config.ts
+└─ tsconfig.json
